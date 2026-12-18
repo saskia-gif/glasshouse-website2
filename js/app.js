@@ -687,7 +687,8 @@ function renderArticle(slug){
     if(typeof p !== 'string') return '';
     if(p.startsWith('Q:'))return `<blockquote>${p.slice(2)}</blockquote>`;
     if(p.startsWith('H:'))return `<h3>${p.slice(2)}</h3>`;
-    return `<p>${p}</p>`;
+    /* a blank line inside a block starts a new paragraph */
+    return p.split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean).map(x=>`<p>${x}</p>`).join('');
   }).join('');
   $q('#articleRoot').innerHTML=`
   <div class="wrap sec">
@@ -1318,7 +1319,8 @@ function renderService(slug){
   $q('#serviceRoot').innerHTML=`
   <div class="wrap sec">
     <div class="sill"><span class="label">${COPY.servicesPage&&COPY.servicesPage.label||'Services'}</span><span class="label">${sv.title}</span></div>
-    <h1 class="display xl rv" style="max-width:16ch">${d.line||sv.title}</h1>
+    <h1 class="display xl rv" style="max-width:16ch">${d.heading||sv.title}</h1>
+    ${d.line?`<p class="display md rv svc-tagline">${d.line}</p>`:''}
     <div class="svc-top"><p class="lede rv d2">${sv.text}</p></div>
   </div>
   <div class="wrap sec--tight" style="padding-top:0">
@@ -1464,6 +1466,7 @@ route();
              aria-hidden="true"></video>
     </div>
     <div class="ppanel__in">
+      ${hero.eyebrow?`<span class="label pdoor__eyebrow">${hero.eyebrow}</span>`:''}
       <h2 class="pdoor__h">${['line1','line2','line3'].map(k=>`<em>${hero[k]||''}</em>`).join('')}</h2>
       <p class="pdoor__lede">${hero.ledePhone || hero.lede || ''}</p>
     </div>
