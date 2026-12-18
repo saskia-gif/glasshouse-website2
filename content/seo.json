@@ -42,7 +42,7 @@
       "key": "home",
       "path": "/",
       "name": "Home",
-      "title": "Glasshouse — social media agency, London",
+      "title": "Social Media Agency London",
       "description": "Glasshouse is a social-first creative agency in London. We build brands by making audiences feel part of the story.",
       "robots": "index, follow",
       "canonical": "",
@@ -66,7 +66,7 @@
       "key": "services",
       "path": "/services/",
       "name": "Services",
-      "title": "Social media services — London",
+      "title": "Social Media Services London",
       "description": "Social media management, strategy, content creation, creative campaigns, community management and influencer campaigns.",
       "robots": "index, follow",
       "canonical": "",
@@ -127,6 +127,26 @@
     {
       "from": "/services/paid-social/",
       "to": "/services/"
+    },
+    {
+      "from": "/journal/tiktok-search-2026/",
+      "to": "/journal/wellness-social-media-marketing/"
+    },
+    {
+      "from": "/journal/community-over-audience/",
+      "to": "/journal/hospitality-social-media/"
+    },
+    {
+      "from": "/journal/creator-briefs/",
+      "to": "/journal/fashion-social-media-strategy/"
+    },
+    {
+      "from": "/journal/short-form-retention/",
+      "to": "/journal/podcast-social-media-strategy/"
+    },
+    {
+      "from": "/journal/agency-news-studio/",
+      "to": "/journal/how-to-choose-a-social-media-agency/"
     }
   ],
   "robotsTxt": "User-agent: *\nAllow: /\n\nSitemap: {{SITEMAP}}\n"

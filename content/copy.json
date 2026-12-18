@@ -1,10 +1,11 @@
 {
   "hero": {
+    "eyebrow": "Social media agency, London",
     "line1": "Invite",
     "line2": "people",
     "line3": "inside",
-    "lede": "We create social strategies that invite people inside: building brands by making audiences feel part of the story.",
-    "ledePhone": "We create social strategies by making audiences feel part of the story.",
+    "lede": "We're a social media agency in London. We bring brands closer to their audiences through strategy, original content and day-to-day management.",
+    "ledePhone": "We bring brands closer to their audiences through strategy, original content and day-to-day management.",
     "filmCaption": "In the feed -  client film",
     "ctaWork": "See the work",
     "ctaContact": "Get in touch",
@@ -64,7 +65,8 @@
   "servicesPage": {
     "label": "Services",
     "sublabel": "Social-first, end to end",
-    "heading": "Strategy, content and community; under one roof.",
+    "heading": "Social media services in London",
+    "tagline": "Strategy, content and community; under one roof.",
     "lede": "We can run everything, or slot into the part you're missing. Most clients start with one service and open the rest of the house over time.",
     "stepsLabel": "How it works",
     "stepsSublabel": "Every engagement, same three moves",
