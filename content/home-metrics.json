@@ -1,7 +1,7 @@
 {
   "items": [
     {
-      "fig": "30M+",
+      "fig": "34M+",
       "lab": "views generated for a single client in under a year"
     },
     {
@@ -9,8 +9,8 @@
       "lab": "month-on-month growth sustained across an account"
     },
     {
-      "fig": "0 → 200K",
-      "lab": "follower growth for one client in under 16 months"
+      "fig": "0 → 195K",
+      "lab": "TikTok followers for one client, built from scratch"
     }
   ]
 }
