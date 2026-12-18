@@ -260,6 +260,15 @@ def main():
                 const l = document.getElementById('loader');
                 if (l) l.classList.remove('out', 'done');
                 document.querySelectorAll('.rv,.rv-pane').forEach(el => el.classList.add('in'));
+                // figures count up on screen. Save the finished number, never a
+                // frame from the middle of the count. A copy is swapped in because
+                // the running animation would otherwise write over the original.
+                document.querySelectorAll('[data-fig]').forEach(el => {
+                    const done = el.cloneNode(false);
+                    done.removeAttribute('data-anim');
+                    done.textContent = el.dataset.fig;
+                    el.replaceWith(done);
+                });
             }""")
             html = finish(page.content())
             rel = "index.html" if r["url"] == "/" else os.path.join(r["url"].strip("/"), "index.html")
