@@ -599,7 +599,7 @@ function renderCase(slug){
       <span class="phone phone--static">
         <span class="phone__island"></span>
         ${src?shot(src,'',who):ph('r916','9:16')}
-        ${src&&isClip(src)?'':'<span class="cs-phone__badge">Replace — vertical video</span>'}
+        ${src?'':'<span class="cs-phone__badge">Replace — vertical video</span>'}
       </span>
       ${cap?`<figcaption>${cap}</figcaption>`:''}
     </figure>`;
@@ -626,7 +626,7 @@ function renderCase(slug){
           <div class="cs-facts__wide"><dt>Services</dt><dd>${c.services.join(' · ')}</dd></div>
         </dl>
       </div>
-      ${inPhone(m.v[0]||m.card,'The work, as it appeared in the feed')}
+      ${inPhone(m.v[0]||m.card,isClip(m.v[0])?'The work, as it appeared in the feed':'')}
     </div>
   </div>
 
