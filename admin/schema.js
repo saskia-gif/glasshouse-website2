@@ -10,6 +10,7 @@ export const SCHEMA = [
     shape:'object',
     fields:[
       {key:'hero', label:'Hero', type:'group', fields:[
+        {key:'eyebrow', label:'Small line above the headline', type:'text'},
         {key:'line1', label:'Headline line 1', type:'text'},
         {key:'line2', label:'Headline line 2', type:'text'},
         {key:'line3', label:'Headline line 3', type:'text'},
@@ -99,6 +100,7 @@ export const SCHEMA = [
         {key:'label', label:'Label', type:'text'},
         {key:'sublabel', label:'Sub-label', type:'text'},
         {key:'heading', label:'Heading', type:'text'},
+        {key:'tagline', label:'Line under the heading', type:'text'},
         {key:'lede', label:'Intro sentence', type:'area'},
         {key:'stepsLabel', label:'How it works — label', type:'text'},
         {key:'stepsSublabel', label:'How it works — sub-label', type:'text'},
@@ -350,7 +352,8 @@ export const SCHEMA = [
     fields:[
       {key:'img', label:'Picture or film', type:'image',
        help:'Shown beside this service on the Services page and at the top of its own page. Tall shapes work best — 4:5 or 9:16.'},
-      {key:'line', label:'Opening line', type:'area'},
+      {key:'heading', label:'Main heading', type:'text', help:'What the service is, in plain words'},
+      {key:'line', label:'Line under the heading', type:'area'},
       {key:'caps', label:'What it covers', type:'list', of:'text'},
       {key:'proof', label:'Case study slug', type:'text', help:'e.g. gigi-clothing'}
     ]
