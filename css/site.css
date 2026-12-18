@@ -1438,3 +1438,9 @@ html:not(.js) .work-row__body{opacity:1;padding-top:1.4rem}
   .knock{right:1rem;bottom:1rem}
   .knock__label-t{font-size:11px}
 }
+
+/* ---------- the plain-English lines that sit beside the headlines ---------- */
+.hero-eyebrow{display:block;font-family:var(--sans);margin-bottom:1.6rem}
+.pdoor__eyebrow{display:block;color:var(--cream);margin-bottom:1.1rem}
+.svc-tagline{max-width:34ch;margin:1.4rem 0 0}
+.article-body a{text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px}
